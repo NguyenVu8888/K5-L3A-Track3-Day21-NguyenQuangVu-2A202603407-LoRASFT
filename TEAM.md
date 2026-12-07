@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: CaNhan · Lớp: L3A · Repo: K5-L3A-Track3-Day21-NguyenQuangVu-2A202603407-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Nguyễn Quang Vũ (trưởng nhóm) | 2A202603407 | Toàn bộ (CP1–CP4, báo cáo) | chưa |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## NguyenQuangVu-2A202603407
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1, CP2, CP3, CP4
+- Đã làm gì: Thực hiện toàn bộ pipeline LoRA SFT gồm kiểm tra mask loss (CP1), chuẩn bị dữ liệu và huấn luyện LoRA trên Qwen3-0.6B (CP2), đánh giá so sánh công bằng với base kèm regression check (CP3), export GGUF và kiểm tra round-trip (CP4), tổng hợp báo cáo.
+- Đóng góp: 100%

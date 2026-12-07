@@ -1,0 +1,37 @@
+{
+ "files": [
+  {
+   "file": "adapted (HF, tr\u01b0\u1edbc export \u00b7 c\u00f9ng task)",
+   "size_mb": null,
+   "pass_k": 0.7333,
+   "pass1": 0.8222,
+   "format": null
+  },
+  {
+   "file": "custom-f16.gguf",
+   "size_mb": 994.2,
+   "pass_k": 0.7,
+   "pass1": 0.8111,
+   "format": null
+  },
+  {
+   "file": "custom-Q8_0.gguf",
+   "size_mb": 531.1,
+   "pass_k": 0.7333,
+   "pass1": 0.8333,
+   "format": null
+  },
+  {
+   "file": "custom-Q4_K_M.gguf",
+   "size_mb": 397.8,
+   "pass_k": 0.7,
+   "pass1": 0.7889,
+   "format": null
+  }
+ ],
+ "template_in_gguf": true,
+ "same_task_ids": true,
+ "template_kwargs_sent": true,
+ "track": "free",
+ "bench": "data/custom/arc_dev.jsonl"
+}

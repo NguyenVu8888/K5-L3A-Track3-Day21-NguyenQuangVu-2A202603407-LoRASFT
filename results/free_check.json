@@ -1,0 +1,33 @@
+{
+ "track": "free",
+ "data": "data/custom/arc_train.jsonl",
+ "split": null,
+ "mask": "last",
+ "examples": 1000,
+ "rows": 1000,
+ "tokens": {
+  "n": 1000,
+  "p50": 103,
+  "p95": 145,
+  "max": 189
+ },
+ "supervised_share": 0.0186,
+ "skipped": 0,
+ "bench": {
+  "spec": "data/custom/arc_dev.jsonl",
+  "items": 60,
+  "scorers": [
+   "choice"
+  ],
+  "episode": false
+ },
+ "overlap": {
+  "items": 60,
+  "exact": 0,
+  "near": 0,
+  "same_group": 0,
+  "examples": []
+ },
+ "row_shown": "NYSEDREGENTS_2006_4_10",
+ "supervised_text": "C<|im_end|>"
+}

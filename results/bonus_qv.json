@@ -1,0 +1,8 @@
+{
+  "target": "q_proj,v_proj",
+  "r": 128,
+  "alpha": 256,
+  "pass_k": 0.6333,
+  "pass1": 0.75,
+  "tokens_per_solved": 143
+}

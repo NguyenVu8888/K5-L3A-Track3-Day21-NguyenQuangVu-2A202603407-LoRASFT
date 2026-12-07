@@ -1,0 +1,36 @@
+{
+ "track": "free",
+ "trained_contract": "custom",
+ "bench": "data/custom/arc_dev.jsonl",
+ "data": "data/custom/arc_train.jsonl",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "best_base_prompt": "few",
+ "k": 3,
+ "n_items": 60,
+ "shots": 4,
+ "pass_k": {
+  "base_best": 0.6167,
+  "adapted": 0.65
+ },
+ "mean_score": {
+  "base_best": 0.6778,
+  "adapted": 0.7556
+ },
+ "tokens_per_solved": {
+  "base_best": 635,
+  "adapted": 142
+ },
+ "regression": {
+  "contract": "sql",
+  "base": 0.05,
+  "adapted": 0.0167,
+  "delta": -0.0333
+ },
+ "overlap": {
+  "items": 60,
+  "exact": 0,
+  "near": 0,
+  "same_group": 0,
+  "examples": []
+ }
+}

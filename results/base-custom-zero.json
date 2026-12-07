@@ -1,0 +1,1766 @@
+{
+ "contract": "custom",
+ "bench": "data/custom/arc_dev.jsonl",
+ "mode": "zero",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "backend": "hf",
+ "label": "live",
+ "k": 3,
+ "temperature": 0.7,
+ "n_tasks": 60,
+ "task_ids": [
+  "ACTAAP_2010_7_11",
+  "AKDE&ED_2012_8_43",
+  "MCAS_1998_4_22",
+  "MCAS_1998_4_25",
+  "MCAS_2000_4_6",
+  "MCAS_2004_5_12",
+  "MCAS_2004_9_6",
+  "MCAS_2011_8_17695",
+  "MCAS_2013_5_17",
+  "MDSA_2010_4_7",
+  "MDSA_2011_4_8",
+  "MSA_2015_8_26",
+  "Mercury_178990",
+  "Mercury_185203",
+  "Mercury_188773",
+  "Mercury_400540",
+  "Mercury_417570",
+  "Mercury_7003710",
+  "Mercury_7008330",
+  "Mercury_7014508",
+  "Mercury_7024518",
+  "Mercury_7025165",
+  "Mercury_7030678",
+  "Mercury_7034930",
+  "Mercury_7069003",
+  "Mercury_7080500",
+  "Mercury_7114940",
+  "Mercury_7163748",
+  "Mercury_7166740",
+  "Mercury_7173513",
+  "Mercury_7173845",
+  "Mercury_7183225",
+  "Mercury_7201915",
+  "Mercury_7212713",
+  "Mercury_7213378",
+  "Mercury_7220238",
+  "Mercury_7227728",
+  "Mercury_7241343",
+  "Mercury_7250215",
+  "Mercury_SC_400037",
+  "Mercury_SC_400049",
+  "Mercury_SC_400171",
+  "Mercury_SC_400185",
+  "Mercury_SC_400201",
+  "Mercury_SC_400589",
+  "Mercury_SC_401592",
+  "Mercury_SC_402159",
+  "Mercury_SC_406661",
+  "Mercury_SC_407784",
+  "Mercury_SC_413081",
+  "Mercury_SC_413138",
+  "Mercury_SC_413454",
+  "Mercury_SC_415418",
+  "Mercury_SC_LBS10789",
+  "NYSEDREGENTS_2014_4_25",
+  "NYSEDREGENTS_2014_8_25",
+  "NYSEDREGENTS_2014_8_3",
+  "TIMSS_2003_8_pg96",
+  "VASoL_2009_5_31",
+  "VASoL_2011_5_3"
+ ],
+ "pass1": 0.5278,
+ "pass_k": 0.4833,
+ "mean_score": 0.5278,
+ "format": null,
+ "prompt_tokens_per_call": 105,
+ "tokens_per_solved": 203,
+ "wall_s": 6.0,
+ "per_task": {
+  "Mercury_7173845": 3,
+  "Mercury_7183225": 3,
+  "Mercury_400540": 0,
+  "Mercury_SC_400201": 0,
+  "Mercury_SC_400049": 3,
+  "MCAS_2004_5_12": 1,
+  "Mercury_7003710": 3,
+  "Mercury_7080500": 3,
+  "VASoL_2011_5_3": 0,
+  "NYSEDREGENTS_2014_8_3": 3,
+  "MCAS_2011_8_17695": 3,
+  "AKDE&ED_2012_8_43": 3,
+  "Mercury_SC_400171": 3,
+  "Mercury_7163748": 1,
+  "Mercury_7173513": 0,
+  "MCAS_1998_4_25": 2,
+  "Mercury_7024518": 3,
+  "Mercury_7034930": 3,
+  "Mercury_417570": 1,
+  "MDSA_2010_4_7": 1,
+  "MDSA_2011_4_8": 3,
+  "Mercury_SC_400185": 3,
+  "Mercury_7014508": 0,
+  "Mercury_SC_413138": 0,
+  "VASoL_2009_5_31": 3,
+  "Mercury_7213378": 0,
+  "Mercury_7008330": 3,
+  "Mercury_7220238": 3,
+  "Mercury_SC_413454": 0,
+  "Mercury_7250215": 3,
+  "Mercury_178990": 3,
+  "Mercury_SC_406661": 2,
+  "MCAS_2004_9_6": 0,
+  "Mercury_SC_415418": 0,
+  "Mercury_SC_400589": 3,
+  "Mercury_SC_407784": 3,
+  "MCAS_2013_5_17": 0,
+  "NYSEDREGENTS_2014_4_25": 3,
+  "ACTAAP_2010_7_11": 0,
+  "Mercury_SC_402159": 3,
+  "Mercury_7069003": 0,
+  "Mercury_7212713": 0,
+  "Mercury_7114940": 0,
+  "Mercury_7201915": 0,
+  "Mercury_7030678": 0,
+  "Mercury_SC_LBS10789": 0,
+  "Mercury_SC_400037": 3,
+  "Mercury_7241343": 0,
+  "TIMSS_2003_8_pg96": 3,
+  "Mercury_185203": 0,
+  "Mercury_7025165": 0,
+  "Mercury_7227728": 0,
+  "Mercury_SC_413081": 3,
+  "MCAS_2000_4_6": 0,
+  "MCAS_1998_4_22": 3,
+  "Mercury_7166740": 0,
+  "NYSEDREGENTS_2014_8_25": 3,
+  "MSA_2015_8_26": 0,
+  "Mercury_188773": 3,
+  "Mercury_SC_401592": 3
+ },
+ "n_shots": 0,
+ "trials": [
+  {
+   "task_id": "Mercury_7173845",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 116,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_7173845",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 116,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_7173845",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 116,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_7183225",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 122,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7183225",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 122,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7183225",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 122,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_400540",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 113,
+   "completion_tokens": 2,
+   "answer": "E"
+  },
+  {
+   "task_id": "Mercury_400540",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 113,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_400540",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 113,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_SC_400201",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 89,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_SC_400201",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 89,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_SC_400201",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 89,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_SC_400049",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 81,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_SC_400049",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 81,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_SC_400049",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 81,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "MCAS_2004_5_12",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 147,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "MCAS_2004_5_12",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 147,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "MCAS_2004_5_12",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 147,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7003710",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 83,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_7003710",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 83,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_7003710",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 83,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_7080500",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 130,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7080500",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 130,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7080500",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 130,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "VASoL_2011_5_3",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "VASoL_2011_5_3",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "VASoL_2011_5_3",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "NYSEDREGENTS_2014_8_3",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "NYSEDREGENTS_2014_8_3",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "NYSEDREGENTS_2014_8_3",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "MCAS_2011_8_17695",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 116,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "MCAS_2011_8_17695",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 116,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "MCAS_2011_8_17695",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 116,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "AKDE&ED_2012_8_43",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "AKDE&ED_2012_8_43",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "AKDE&ED_2012_8_43",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_SC_400171",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 94,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_SC_400171",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 94,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_SC_400171",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 94,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_7163748",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 137,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7163748",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 137,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_7163748",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 137,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7173513",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 122,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7173513",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 122,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7173513",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 122,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "MCAS_1998_4_25",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 121,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "MCAS_1998_4_25",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 121,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "MCAS_1998_4_25",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 121,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_7024518",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 105,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_7024518",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 105,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_7024518",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 105,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_7034930",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 102,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_7034930",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 102,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_7034930",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 102,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_417570",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 170,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_417570",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 170,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_417570",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 170,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "MDSA_2010_4_7",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 90,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "MDSA_2010_4_7",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 90,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "MDSA_2010_4_7",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 90,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "MDSA_2011_4_8",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 113,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "MDSA_2011_4_8",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 113,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "MDSA_2011_4_8",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 113,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_SC_400185",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 89,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_SC_400185",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 89,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_SC_400185",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 89,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_7014508",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 112,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7014508",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 112,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7014508",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 112,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_SC_413138",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_SC_413138",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_SC_413138",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "VASoL_2009_5_31",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 104,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "VASoL_2009_5_31",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 104,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "VASoL_2009_5_31",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 104,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7213378",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 81,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_7213378",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 81,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7213378",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 81,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7008330",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 81,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_7008330",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 81,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_7008330",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 81,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_7220238",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 114,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_7220238",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 114,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_7220238",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 114,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_SC_413454",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 109,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_SC_413454",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 109,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_SC_413454",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 109,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7250215",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 110,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_7250215",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 110,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_7250215",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 110,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_178990",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 84,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_178990",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 84,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_178990",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 84,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_SC_406661",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 104,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_SC_406661",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 104,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_SC_406661",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 104,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "MCAS_2004_9_6",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 156,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "MCAS_2004_9_6",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 156,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "MCAS_2004_9_6",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 156,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_SC_415418",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_SC_415418",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_SC_415418",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_SC_400589",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 88,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_SC_400589",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 88,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_SC_400589",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 88,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_SC_407784",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 100,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_SC_407784",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 100,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_SC_407784",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 100,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "MCAS_2013_5_17",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 109,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "MCAS_2013_5_17",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 109,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "MCAS_2013_5_17",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 109,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "NYSEDREGENTS_2014_4_25",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "NYSEDREGENTS_2014_4_25",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "NYSEDREGENTS_2014_4_25",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 93,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "ACTAAP_2010_7_11",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 129,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "ACTAAP_2010_7_11",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 129,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "ACTAAP_2010_7_11",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 129,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_SC_402159",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 105,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_SC_402159",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 105,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_SC_402159",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 105,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_7069003",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 89,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_7069003",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 89,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_7069003",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 89,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_7212713",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 133,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_7212713",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 133,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7212713",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 133,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7114940",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 101,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7114940",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 101,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7114940",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 101,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7201915",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 105,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7201915",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 105,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_7201915",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 105,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_7030678",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 97,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7030678",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 97,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7030678",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 97,
+   "completion_tokens": 2,
+   "answer": "E"
+  },
+  {
+   "task_id": "Mercury_SC_LBS10789",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 79,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_SC_LBS10789",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 79,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_SC_LBS10789",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 79,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_SC_400037",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 90,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_SC_400037",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 90,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_SC_400037",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 90,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "Mercury_7241343",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 119,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_7241343",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 119,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_7241343",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 119,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "TIMSS_2003_8_pg96",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 102,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "TIMSS_2003_8_pg96",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 102,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "TIMSS_2003_8_pg96",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 102,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_185203",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 81,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_185203",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 81,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_185203",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 81,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7025165",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 95,
+   "completion_tokens": 2,
+   "answer": "E"
+  },
+  {
+   "task_id": "Mercury_7025165",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 95,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7025165",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 95,
+   "completion_tokens": 2,
+   "answer": "E"
+  },
+  {
+   "task_id": "Mercury_7227728",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 116,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7227728",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 116,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7227728",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 116,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_SC_413081",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 94,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_SC_413081",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 94,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_SC_413081",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 94,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "MCAS_2000_4_6",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 78,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "MCAS_2000_4_6",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 78,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "MCAS_2000_4_6",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 78,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "MCAS_1998_4_22",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 140,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "MCAS_1998_4_22",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 140,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "MCAS_1998_4_22",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 140,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_7166740",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 136,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_7166740",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 136,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "Mercury_7166740",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 136,
+   "completion_tokens": 2,
+   "answer": "C"
+  },
+  {
+   "task_id": "NYSEDREGENTS_2014_8_25",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 86,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "NYSEDREGENTS_2014_8_25",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 86,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "NYSEDREGENTS_2014_8_25",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 86,
+   "completion_tokens": 2,
+   "answer": "B"
+  },
+  {
+   "task_id": "MSA_2015_8_26",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 104,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "MSA_2015_8_26",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 104,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "MSA_2015_8_26",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 104,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_188773",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 105,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_188773",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 105,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_188773",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 105,
+   "completion_tokens": 2,
+   "answer": "D"
+  },
+  {
+   "task_id": "Mercury_SC_401592",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 86,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_SC_401592",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 86,
+   "completion_tokens": 2,
+   "answer": "A"
+  },
+  {
+   "task_id": "Mercury_SC_401592",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 86,
+   "completion_tokens": 2,
+   "answer": "A"
+  }
+ ],
+ "name": "base-custom-zero"
+}
